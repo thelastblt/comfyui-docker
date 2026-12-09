@@ -1,7 +1,7 @@
 # ---------- Stage 1: builder ----------
 FROM ubuntu:26.04 AS builder
 
-ARG COMFYUI_VERSION=0.47.0
+ARG COMFYUI_VERSION=0.48.0
 ENV DEBIAN_FRONTEND=noninteractive
 
 # git: fetch ComfyUI; python3.14-venv: only needed to *create* the venv.
